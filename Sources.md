@@ -30,4 +30,4 @@ http://receivetipstricks.com/heres-the-small-list-of-fb-chat-codes/ (16.03.16  1
 https://en.wikipedia.org/wiki/New_media (16.03.16  12:32 Uhr)
 http://www.newmedia.org/what-is-new-media.html (16.03.16  12:59 Uhr)
 http://transl8it.com/ (16.03.2016  12:55)
-
+Webber, Tamara; "Easy", London 2012, p. 31 & 76
